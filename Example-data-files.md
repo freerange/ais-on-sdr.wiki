@@ -11,7 +11,7 @@
 [gnuais-testmessages]: http://gnuais.svn.sourceforge.net/viewvc/gnuais/trunk/testmessages/
 [helsinki-210-messages.raw]: https://github.com/wiki/freerange/ais-on-sdr/example-data/helsinki-210-messages.raw
 
-## WAV file of data from Long Beach
+## WAV file containing data from Long Beach
 
 [Download long-beach-160-messages.wav][long-beach-160-messages.wav]
 
@@ -26,7 +26,7 @@
 [aismon-files]: https://groups.yahoo.com/neo/groups/aismon/files
 [long-beach-160-messages.wav]: https://github.com/wiki/freerange/ais-on-sdr/example-data/long-beach-160-messages.wav
 
-## Ogg file of data from Long Beach
+## Ogg file containing data from Long Beach
 
 [Download long-beach-42-messages.ogg][long-beach-42-messages.ogg]
 
