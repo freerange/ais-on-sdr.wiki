@@ -17,10 +17,16 @@ make
 
 ## Testing AISDecoder with a raw AIS data file
 
-wget http://gnuais.svn.sourceforge.net/viewvc/gnuais/trunk/testmessages/gnuais-stereo-2rx.raw?revision=67
-mv gnuais-stereo-2rx.raw\?revision\=67 ais-audio.raw
+```
+wget "http://gnuais.svn.sourceforge.net/viewvc/gnuais/trunk/testmessages/gnuais-stereo-2rx.raw?revision=67" -O ais-audio.raw
 
-./aisdecoder -h 127.0.0.1 -p12345 -a file -f ~/Downloads/ais-audio.raw -d
+./aisdecoder -h 127.0.0.1 -p 12345 -a file -f ~/Downloads/ais-audio.raw -d
+```
+
+If everything's working as expected then you should see lots of output similar to:
+
+```
+!AIVDM,1,1,,A,402<HSiuRg63k1mCKVRLg<Q00L1=,0*26
 ```
 
 I _think_ I need to be able to play audio on line/mic in as that's what aisdecoder reads from.
