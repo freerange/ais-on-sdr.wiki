@@ -8,4 +8,6 @@ sudo apt-get install gnuais
 sudo apt-get install gnuaisgui
 ```
 
+You might want to check [[Testing GNU AIS]] next.
+
 [GNU AIS homepage]: http://gnuais.sourceforge.net/
