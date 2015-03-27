@@ -1,6 +1,4 @@
-I started by downloading the [64bit Ubuntu 14.04 image from osboxes.org](http://www.osboxes.org/ubuntu/).
-
-[AISDecoder website](http://www.aishub.net/aisdecoder-via-sound-card.html).
+This walks through install [AISDecoder][] in Ubuntu.
 
 ```
 sudo apt-get install cmake
@@ -25,3 +23,5 @@ mv gnuais-stereo-2rx.raw\?revision\=67 ais-audio.raw
 I _think_ I need to be able to play audio on line/mic in as that's what aisdecoder reads from.
 
 I can redirect the speaker output to line-in using pavucontrol as per [this article](https://www.kirsle.net/blog/entry/redirect-audio-out-to-mic-in--linux-).
+
+[AISDecoder]: http://www.aishub.net/aisdecoder-via-sound-card.html
