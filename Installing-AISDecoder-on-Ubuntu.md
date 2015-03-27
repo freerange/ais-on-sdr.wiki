@@ -1,4 +1,4 @@
-This walks through install [AISDecoder][] in Ubuntu.
+This walks through installing [AISDecoder][] in Ubuntu.
 
 ```
 sudo apt-get install cmake
