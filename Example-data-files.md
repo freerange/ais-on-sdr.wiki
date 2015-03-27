@@ -1,4 +1,6 @@
-## helsinki-210-messages.raw
+## Raw data from Helsinki
+
+[Download helsinki-210-messages.raw][helsinki-210-messages.raw]
 
 * Raw data that can be read directly by AISDecoder or GNU AIS.
 * Contains about 210 NMEA messages from boats around Helsinki.
@@ -7,3 +9,4 @@
 
 [ais-hub-forum-thread]: http://forum.aishub.net/ais-decoder/ais-decoder-beta-release/msg12759/#msg12759
 [gnuais-testmessages]: http://gnuais.svn.sourceforge.net/viewvc/gnuais/trunk/testmessages/
+[helsinki-210-messages.raw]: https://github.com/wiki/freerange/ais-on-sdr/example-data/helsinki-210-messages.raw
