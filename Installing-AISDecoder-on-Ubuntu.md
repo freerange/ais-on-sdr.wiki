@@ -15,6 +15,6 @@ cmake ../ -DCMAKE_BUILD_TYPE=RELEASE
 make
 ```
 
-You might to check [[Testing AISDecoder]] next.
+You might want to check [[Testing AISDecoder]] next.
 
 [AISDecoder]: http://www.aishub.net/aisdecoder-via-sound-card.html
