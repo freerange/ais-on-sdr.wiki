@@ -31,3 +31,9 @@ cat helsinki-210-messages.raw > /tmp/ais
 
 # Observe the boats appearing in the GUI
 ```
+
+## With an audio file
+
+Following the instructions under "With an audio file" in [Testing AISDecoder](https://github.com/freerange/ais-on-sdr/wiki/Testing-AISDecoder#with-an-audio-file).
+
+This only difference to those instructions is that you need to start `gnuais` in place of starting `aisdecoder`. Everything else should be the same.
