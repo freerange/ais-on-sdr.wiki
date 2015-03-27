@@ -1,7 +1,6 @@
 ## Raw data from Helsinki
 
-[Download helsinki-210-messages.raw][helsinki-210-messages.raw]
-
+* [Download helsinki-210-messages.raw][helsinki-210-messages.raw]
 * Contains raw data that can be read directly by AISDecoder and GNU AIS.
 * Contains about 210 NMEA messages from boats around Helsinki.
 * I saw this file mentioned in [this thread on the AIS Hub forums][ais-hub-forum-thread].
@@ -13,8 +12,7 @@
 
 ## WAV file containing data from Long Beach
 
-[Download long-beach-160-messages.wav][long-beach-160-messages.wav]
-
+* [Download long-beach-160-messages.wav][long-beach-160-messages.wav]
 * Contains data that can be interpreted by AISDecoder and GNU AIS.
 * Contains about 160 NMEA messages from boats around Long Beach.
 * I downloaded this file (previously named LA_LB_Snippet.wav) from the [files section of the AISMon Yahoo Group][aismon-files].
@@ -28,8 +26,7 @@
 
 ## Ogg file containing data from Long Beach
 
-[Download long-beach-42-messages.ogg][long-beach-42-messages.ogg]
-
+* [Download long-beach-42-messages.ogg][long-beach-42-messages.ogg]
 * Contains data that can be interpreted by AISDecoder and GNU AIS.
 * Contains about 42 NMEA messages from boats around Long Beach.
 * I downloaded this file (previously named AISSound.ogg) from the [source of the audio][rtl-sdr-audio] embedded in [this page at rtl-sdr.com][rtl-sdr-page].
