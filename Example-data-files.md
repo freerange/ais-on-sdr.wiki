@@ -2,7 +2,7 @@
 
 [Download helsinki-210-messages.raw][helsinki-210-messages.raw]
 
-* Raw data that can be read directly by AISDecoder or GNU AIS.
+* Contains raw data that can be read directly by AISDecoder or GNU AIS.
 * Contains about 210 NMEA messages from boats around Helsinki.
 * I saw this file mentioned in [this thread on the AIS Hub forums][ais-hub-forum-thread].
 * I downloaded this file (previously named gnuais-stero-2rx.raw) from the [testmessages directory in the gnuais repository on sourceforge][gnuais-testmessages].
