@@ -18,9 +18,9 @@ make
 ## Testing AISDecoder with a raw AIS data file
 
 ```
-wget "http://gnuais.svn.sourceforge.net/viewvc/gnuais/trunk/testmessages/gnuais-stereo-2rx.raw?revision=67" -O ais-audio.raw
+wget "https://github.com/freerange/ais-on-sdr/wiki/example-data/helsinki-210-messages.raw"
 
-./aisdecoder -h 127.0.0.1 -p 12345 -a file -f ~/Downloads/ais-audio.raw -d
+./aisdecoder -h 127.0.0.1 -p 12345 -a file -f ~/Downloads/helsinki-210-messages.raw -d
 ```
 
 If everything's working as expected then you should see lots of output similar to:
@@ -45,7 +45,7 @@ Select the "Recording" tab. It should be empty at the moment as nothing's listen
 
 Download an audio file containing AIS data:
 
-    `TODO: Fill this in once github is back`
+    `wget "https://github.com/freerange/ais-on-sdr/wiki/example-data/long-beach-160-messages.wav"`
 
 Start `aisdecoder`:
 
