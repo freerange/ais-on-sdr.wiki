@@ -13,6 +13,9 @@ mkdir build
 cd build/
 cmake ../ -DCMAKE_BUILD_TYPE=RELEASE
 make
+```
+
+## Testing AISDecoder with a raw AIS data file
 
 wget http://gnuais.svn.sourceforge.net/viewvc/gnuais/trunk/testmessages/gnuais-stereo-2rx.raw?revision=67
 mv gnuais-stereo-2rx.raw\?revision\=67 ais-audio.raw
