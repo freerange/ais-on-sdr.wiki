@@ -14,6 +14,8 @@ This resulted in the following raw data files:
 * [test-161975000-p35-s48k.raw](test-161975000-p35-s48k.raw)
 * [test-161967400-p15-s48k.raw](test-161967400-p15-s48k.raw)
 
+I chose the frequency (`-f option`) values based on the signals I could see in [GQRX](http://gqrx.dk/) running on my Mac laptop. The signals all seemed pretty weak. I chose the value of the PPM error (`-p` option) based on the value (`35`) used in the example in [this README](https://github.com/seandepagnier/rtlsdr_pi). And that README suggests I also experimented by changing it to `15` in the last capture.
+
 ## Decoding raw AIS data
 
 I tried to decode the AIS NMEA sentences from the raw files captured above using `aisdecoder` on the Ubuntu Virtual Box VM running on my Mac laptop. I ran the following commands:
