@@ -51,3 +51,5 @@ I used [AGG Software's Online AIS Decoder](http://www.aggsoft.com/ais-decoder.ht
 | Communication Received Stations | No value |  |
 | Communication Slot Offset | No value |
 ----------------------------------------
+
+The position is [alongside one of the docks in Southampton](https://www.google.com/maps?q=50.8925283333333,-1.39816666666667) which seems to make sense.
