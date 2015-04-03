@@ -7,6 +7,13 @@ I captured 4 x raw AIS data files by running the following commands on my Mac la
 * `rtl_fm -f 161975000 -p 35 -s 48k > test-161975000-p35-s48k.raw`
 * `rtl_fm -f 161967400 -p 15 -s 48k > test-161967400-p15-s48k.raw`
 
+This resulted in the following raw data files:
+
+* [test-162018500-p35-s48k.raw](/test-162018500-p35-s48k.raw)
+* [test-162025000-p35-s48k.raw](/test-162025000-p35-s48k.raw)
+* [test-161975000-p35-s48k.raw](/test-161975000-p35-s48k.raw)
+* [test-161967400-p15-s48k.raw](/test-161967400-p15-s48k.raw)
+
 ## Decoding raw AIS data
 
 I tried to decode the AIS NMEA sentences from the raw files captured above using `aisdecoder` on the Ubuntu Virtual Box VM running on my Mac laptop. I ran the following commands:
