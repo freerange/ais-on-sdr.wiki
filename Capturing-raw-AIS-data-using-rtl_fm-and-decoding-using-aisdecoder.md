@@ -22,9 +22,8 @@ Unfortunately only a single NMEA sentence was decoded (from the last file: `test
 
 I used [AGG Software's Online AIS Decoder](http://www.aggsoft.com/ais-decoder.htm) to decode this NMEA sentence:
 
-------------------------------
 | Name | Value | Description |
---------------------------|
+-------|-------|----------|
 | Packet Type | AIVDM |  |
 | CHANNEL | A |  |
 | Message Type | 1 | Scheduled Position Report |
