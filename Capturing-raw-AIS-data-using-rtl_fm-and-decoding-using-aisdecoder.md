@@ -9,10 +9,10 @@ I captured 4 x raw AIS data files by running the following commands on my Mac la
 
 This resulted in the following raw data files:
 
-* [test-162018500-p35-s48k.raw](/test-162018500-p35-s48k.raw)
-* [test-162025000-p35-s48k.raw](/test-162025000-p35-s48k.raw)
-* [test-161975000-p35-s48k.raw](/test-161975000-p35-s48k.raw)
-* [test-161967400-p15-s48k.raw](/test-161967400-p15-s48k.raw)
+* [test-162018500-p35-s48k.raw](test-162018500-p35-s48k.raw)
+* [test-162025000-p35-s48k.raw](test-162025000-p35-s48k.raw)
+* [test-161975000-p35-s48k.raw](test-161975000-p35-s48k.raw)
+* [test-161967400-p15-s48k.raw](test-161967400-p15-s48k.raw)
 
 ## Decoding raw AIS data
 
