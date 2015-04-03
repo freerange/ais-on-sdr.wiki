@@ -53,5 +53,3 @@ I used [AGG Software's Online AIS Decoder](http://www.aggsoft.com/ais-decoder.ht
 ----------------------------------------
 
 The position is [alongside one of the docks in Southampton](https://www.google.com/maps?q=50.8925283333333,-1.39816666666667) which seems to make sense.
-
-<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2516.6856425982737!2d-1.3981667!3d50.892528299999995!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTDCsDUzJzMzLjEiTiAxwrAyMyc1My40Ilc!5e0!3m2!1sen!2s!4v1428062786407" width="600" height="450" frameborder="0" style="border:0"></iframe>
