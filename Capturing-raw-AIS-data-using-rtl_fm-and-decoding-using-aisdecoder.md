@@ -52,4 +52,5 @@ I used [AGG Software's Online AIS Decoder](http://www.aggsoft.com/ais-decoder.ht
 | Communication Slot Offset | No value |
 ----------------------------------------
 
-The position is [alongside one of the docks in Southampton](https://www.google.com/maps?q=50.8925283333333,-1.39816666666667) which seems to make sense.
+* The position is [alongside one of the docks in Southampton](https://www.google.com/maps?q=50.8925283333333,-1.39816666666667) which seems to make sense.
+* The "User ID" appears to be the [MMSI](http://en.wikipedia.org/wiki/Maritime_Mobile_Service_Identity) for the Southampton-based tug [Svitzer Alma](http://www.marinetraffic.com/ais/details/ships/shipid:182793/mmsi:232002712/imo:9141144/vessel:SVITZER_ALMA).
