@@ -9,10 +9,10 @@ I captured 4 x raw AIS data files by running the following commands on my Mac la
 
 This resulted in the following raw data files:
 
-* [2015-04-19-test-161975000-p45-s48k.raw][]
-* [2015-04-19-test-161975000-p50-s48k.raw][]
-* [2015-04-19-test-162025000-p45-s48k.raw][]
-* [2015-04-19-test-162025000-p50-s48k.raw][]
+* [2015-04-19-test-161975000-p45-s48k.raw](2015-04-19-test-161975000-p45-s48k.raw)
+* [2015-04-19-test-161975000-p50-s48k.raw](2015-04-19-test-161975000-p50-s48k.raw)
+* [2015-04-19-test-162025000-p45-s48k.raw](2015-04-19-test-162025000-p45-s48k.raw)
+* [2015-04-19-test-162025000-p50-s48k.raw](2015-04-19-test-162025000-p50-s48k.raw)
 
 ### Notes
 
@@ -31,19 +31,19 @@ I decoded the AIS NMEA sentences from the raw files captured above using `aisdec
 
 This resulted in decoded NMEA sentences in the following text files:
 
-* [2015-04-19-test-161975000-p45-s48k.nmea][]
-* [2015-04-19-test-161975000-p50-s48k.nmea][]
-* [2015-04-19-test-162025000-p45-s48k.nmea][]
-* [2015-04-19-test-162025000-p50-s48k.nmea][]
+* [2015-04-19-test-161975000-p45-s48k.nmea](2015-04-19-test-161975000-p45-s48k.nmea)
+* [2015-04-19-test-161975000-p50-s48k.nmea](2015-04-19-test-161975000-p50-s48k.nmea)
+* [2015-04-19-test-162025000-p45-s48k.nmea](2015-04-19-test-162025000-p45-s48k.nmea)
+* [2015-04-19-test-162025000-p50-s48k.nmea](2015-04-19-test-162025000-p50-s48k.nmea)
 
 A total of 80 AIS sentences were decoded despite the west end of the Solent not having much shipping visible at the time.
 
 I tried to use [AGG Software's Online AIS Decoder](http://www.aggsoft.com/ais-decoder.htm) to decode the NMEA sentences, but I kept getting an error. So I then found this [Online AIS Message Decoder](http://ais.tbsalling.dk/) website which seemed to work ok. However, I also came across the [gpsdecode Ubuntu package](http://manpages.ubuntu.com/manpages/lucid/man1/gpsdecode.1.html) and I used this to convert my `.nmea` files into translated `.json`:
 
-* [2015-04-19-test-161975000-p45-s48k.json][]
-* [2015-04-19-test-161975000-p50-s48k.json][]
-* [2015-04-19-test-162025000-p45-s48k.json][]
-* [2015-04-19-test-162025000-p50-s48k.json][]
+* [2015-04-19-test-161975000-p45-s48k.json](2015-04-19-test-161975000-p45-s48k.json)
+* [2015-04-19-test-161975000-p50-s48k.json](2015-04-19-test-161975000-p50-s48k.json)
+* [2015-04-19-test-162025000-p45-s48k.json](2015-04-19-test-162025000-p45-s48k.json)
+* [2015-04-19-test-162025000-p50-s48k.json](2015-04-19-test-162025000-p50-s48k.json)
 
 I used the following Ruby script to convert the JSON for type-1 NMEA sentences into a single CSV file:
 
