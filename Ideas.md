@@ -1,4 +1,4 @@
-
+* Make use of the [nmea_plus](https://github.com/ifreecarve/nmea_plus) gem
 * See whether we can use `aisdecoder` to decode AIS messages from raw files captured on ferry
 * Look for websites/online services which make raw AIS data available
 * Make co-linear antenna & try receiving AIS signal from office or Chris' flat
