@@ -18,7 +18,7 @@ I used the [`parse_nmea`][3] script to parse the NMEA messages using the followi
 
 This generated an output file: [`2017-12-23-ais.nmea.csv`][4]
 
-I then imported this CSV file into [a Google Map][5].
+I then imported this CSV file into [a Google Map][5]. Note that due to the absence of an antenna and/or no other ships being around in the Solent in the depths of winter, only the car ferry itself was recorded.
     
 [1]: https://www.tindie.com/products/Quarkelec/a021-shipboatmarine-ais-receiver-usb-connector/
 [2]: https://github.com/freerange/ais-on-sdr/blob/master/2017-12-23-ais.nmea
